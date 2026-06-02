@@ -1,0 +1,15 @@
+<svg width="720" height="960" viewBox="0 0 720 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="960" fill="#211b19"/>
+  <rect x="94" y="190" width="532" height="620" fill="#e9dfcf"/>
+  <rect x="126" y="232" width="468" height="96" fill="#2e2925"/>
+  <rect x="126" y="362" width="468" height="16" fill="#9a3d34"/>
+  <rect x="126" y="426" width="354" height="13" fill="#665d53"/>
+  <rect x="126" y="480" width="420" height="13" fill="#665d53"/>
+  <rect x="126" y="534" width="298" height="13" fill="#665d53"/>
+  <rect x="126" y="620" width="468" height="92" fill="#2e2925"/>
+  <path d="M382 214L522 736" stroke="#9a3d34" stroke-width="6"/>
+  <circle cx="520" cy="270" r="54" stroke="#b18334" stroke-width="5"/>
+  <text x="72" y="112" fill="#f0e6d6" font-family="serif" font-size="58" font-weight="700">无声档案</text>
+  <text x="76" y="172" fill="#b18334" font-family="sans-serif" font-size="24">SILENT ARCHIVE</text>
+  <text x="76" y="868" fill="#f0e6d6" font-family="sans-serif" font-size="28">许南桥</text>
+</svg>

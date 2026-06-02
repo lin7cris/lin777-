@@ -1,0 +1,13 @@
+<svg width="720" height="960" viewBox="0 0 720 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="960" fill="#10221f"/>
+  <path d="M80 720C198 580 302 514 420 522C508 528 576 574 640 650V902H80V720Z" fill="#17443f"/>
+  <path d="M120 304C206 238 296 206 390 210C474 214 548 248 612 312" stroke="#d8b05f" stroke-width="5"/>
+  <path d="M96 612C244 540 396 538 624 614" stroke="#6cc3bc" stroke-width="3" opacity=".65"/>
+  <circle cx="532" cy="188" r="74" fill="#e8dbc0"/>
+  <circle cx="505" cy="164" r="74" fill="#10221f"/>
+  <path d="M360 336L412 458H308L360 336Z" fill="#f0e7d5"/>
+  <path d="M360 302L438 486H282L360 302Z" stroke="#6cc3bc" stroke-width="4"/>
+  <text x="72" y="112" fill="#f5ead8" font-family="serif" font-size="58" font-weight="700">星港夜航</text>
+  <text x="76" y="172" fill="#d8b05f" font-family="sans-serif" font-size="24">XING GANG YE HANG</text>
+  <text x="76" y="856" fill="#f5ead8" font-family="sans-serif" font-size="28">林知遥</text>
+</svg>

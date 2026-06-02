@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f7f2e8;
+  --paper-strong: #eee4d2;
+  --ink: #1c2722;
+  --muted: #68736d;
+  --line: #d9cebb;
+  --teal: #26746f;
+  --red: #9a3d34;
+  --gold: #b18334;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui,
+    sans-serif;
+  letter-spacing: 0;
+}
+
+a,
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(38, 116, 111, 0.22);
+}
+
+.reader-control {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid currentColor;
+  padding: 8px 10px;
+  font-size: 14px;
+  line-height: 1;
+  opacity: 0.82;
+  transition:
+    opacity 160ms ease,
+    background-color 160ms ease;
+}
+
+.reader-control:hover {
+  opacity: 1;
+  background: rgba(38, 116, 111, 0.12);
+}
+
+.reader-content {
+  font-family:
+    "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+}
+
+.reader-content p + p {
+  margin-top: 1.25em;
+}
+
+.reader-nav,
+.reader-nav-disabled {
+  display: flex;
+  min-height: 46px;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid currentColor;
+  padding: 12px;
+}
+
+.reader-nav {
+  opacity: 0.86;
+  transition:
+    opacity 160ms ease,
+    background-color 160ms ease;
+}
+
+.reader-nav:hover {
+  opacity: 1;
+  background: rgba(38, 116, 111, 0.12);
+}
+
+.reader-nav-disabled {
+  opacity: 0.34;
+}

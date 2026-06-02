@@ -1,0 +1,13 @@
+<svg width="720" height="960" viewBox="0 0 720 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="960" fill="#f2eadb"/>
+  <path d="M0 690C126 630 220 652 326 706C444 766 552 774 720 690V960H0V690Z" fill="#78aaa0"/>
+  <path d="M76 390H644V740H76V390Z" fill="#c99f55"/>
+  <path d="M122 334H598V744H122V334Z" fill="#fff7e9" stroke="#1c2722" stroke-width="5"/>
+  <path d="M170 408H552" stroke="#d9cebb" stroke-width="6"/>
+  <path d="M170 476H552" stroke="#d9cebb" stroke-width="6"/>
+  <path d="M170 544H476" stroke="#d9cebb" stroke-width="6"/>
+  <path d="M510 618C538 590 582 612 582 654C582 704 518 728 510 790C502 728 438 704 438 654C438 612 482 590 510 618Z" fill="#9a3d34"/>
+  <text x="72" y="112" fill="#1c2722" font-family="serif" font-size="58" font-weight="700">晴川书纪</text>
+  <text x="76" y="172" fill="#26746f" font-family="sans-serif" font-size="24">LETTERS BY THE RIVER</text>
+  <text x="76" y="868" fill="#1c2722" font-family="sans-serif" font-size="28">孟晚青</text>
+</svg>
